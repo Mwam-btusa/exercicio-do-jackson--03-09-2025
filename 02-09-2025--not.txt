@@ -1,0 +1,134 @@
+02-09-2025--19-00
+
+
+
+02-09-2025
+esta subindo no celular a react navigation
+necessario as telas agora
+
+
+npm install
+npx expo start --tunnel
+
+
+del node_modules
+npm install
+npx expo start --tunnel
+
+
+
+npx @react-native-community/cli init StarWarsApp07
+
+
+
+npm install @react-navigation/native @react-navigation/native-stack
+npm install react-native-screens react-native-safe-area-context
+
+npm install expo
+
+
+
+
+
+
+
+npm install @react-native-async-storage/async-storage
+
+
+
+npx @react-native-community/cli init StarWarsApp --template react-native-template-typescript
+
+
+npm install @react-navigation/native @react-navigation/native-stack
+npm install react-native-screens react-native-safe-area-context
+
+npm install @react-navigation/native @react-navigation/native-stack react-native-screens react-native-safe-area-context
+
+
+
+
+01-09-2025
+npm install @react-native-async-storage/async-storage@2.1.2
+
+npx expo-doctor
+
+npx react-native run-android
+
+
+
+
+
+31-08-2025
+
+C:\Users\Mwam\StarWarsApp
+
+gradlew.bat clean
+
+npm cache clean --force
+del package-lock.json
+
+npm install @types/react@^19.1.0
+
+npm install
+
+npx react-native run-android
+
+
+
+
+npm cache clean --force
+delete a pasta node_modules
+del package-lock.json
+npm install
+
+
+C:\Program Files\Java\jdk-24
+
+Pressione as teclas Win + R no teclado.
+
+Na janela que se abrir, digite sysdm.cpl e pressione Enter. Isso abrirá a janela "Propriedades do Sistema".
+
+Vá para a aba "Avançado".
+
+Clique no botão "Variáveis de Ambiente...".
+
+Na seção "Variáveis do sistema", encontre a variável JAVA_HOME.
+
+Selecione-a e clique em "Editar...".
+
+No campo "Valor da variável", coloque o novo caminho: C:\Program Files\Java\jdk-24.
+
+Clique em "OK" para salvar e feche todas as janelas
+
+
+
+
+C:\Program Files\Android\jdk\jdk-8.0.302.8-hotspot\jdk8u302-b08
+
+C:\Users\Mwam\AppData\Local\Android\Sdk\platform-tools
+
+
+ 29-08-2025
+
+ npx create-expo-app StarWarApp -–template blank
+
+npm install @react-native-async-storage/async-storage@2.1.2
+
+
+npm install react-native@0.79.5
+
+
+no diretorio do projeto
+npx expo-doctor 
+
+npm install metro@^0.82.0 metro-resolver@^0.82.0 metro-config@^0.82.0
+
+
+npx expo install --check
+
+del package-lock.json
+
+
+npx react-native run-android
+NÃO FUNCIONOU
+foi necessario instalar o emulador do android
